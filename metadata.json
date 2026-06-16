@@ -1,0 +1,6 @@
+{
+  "name": "Hong Yu chae Portfolio",
+  "description": "An elegant, high-end content creator portfolio for Hong Yu chae.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
